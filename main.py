@@ -3,6 +3,7 @@
 import os
 from pathlib import Path
 
+# One polite rule covering: cover food, clean up, collect at the beep, no fish.
 LINE = (
     "Dearest colleague, please cover your food, wipe up any explosions, "
     "collect it at the beep, and never microwave fish. We are all begging you."
